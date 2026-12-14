@@ -25,7 +25,7 @@ export function Businesses() {
       <div className="mx-auto flex max-w-6xl flex-col gap-14 px-5 py-20 md:px-8 md:py-28">
         <h2
           id="businesses-heading"
-          className="max-w-2xl font-display text-3xl font-semibold tracking-tight text-balance md:text-4xl"
+          className="max-w-2xl font-display text-3xl leading-[1.1] font-semibold tracking-tight text-balance md:text-4xl"
         >
           Working capital for both sides of a sale
         </h2>

@@ -38,7 +38,7 @@ export function Faq() {
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-20 md:px-8 md:py-28 lg:grid-cols-[1fr_2fr] lg:gap-16">
         <h2
           id="faq-heading"
-          className="font-display text-3xl font-semibold tracking-tight text-balance md:text-4xl"
+          className="font-display text-3xl leading-[1.1] font-semibold tracking-tight text-balance md:text-4xl"
         >
           Common questions
         </h2>

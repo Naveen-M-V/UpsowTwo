@@ -26,11 +26,11 @@ export function Hero() {
         <div className="flex max-w-3xl flex-col items-start gap-7">
           <h1
             id="hero-heading"
-            className="font-display text-5xl leading-[1.05] font-semibold tracking-tight text-balance md:text-7xl"
+            className="font-display text-5xl leading-[1.1] font-bold tracking-tight text-balance md:text-[70px]"
           >
-            Your buyer pays later. You get paid now.
+            Credit infrastructure for B2B trade.
           </h1>
-          <p className="max-w-2xl text-lg leading-relaxed text-pretty text-muted-foreground md:text-xl">
+          <p className="max-w-2xl text-lg leading-relaxed font-normal text-pretty text-muted-foreground md:text-[20px]">
             Upsow is building a credit platform for B2B trade in India. Buyers
             get time to pay, sellers receive the invoice amount on delivery,
             and a regulated lending partner covers the period in between.

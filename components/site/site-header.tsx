@@ -24,7 +24,7 @@ export function SiteHeader() {
         </a>
 
         <nav aria-label="Primary" className="hidden md:block">
-          <ul className="flex items-center gap-8 text-sm text-muted-foreground">
+          <ul className="flex items-center gap-8 text-[15px] font-medium text-muted-foreground">
             {links.map((link) => (
               <li key={link.href}>
                 <a

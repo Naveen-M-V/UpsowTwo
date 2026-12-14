@@ -27,11 +27,11 @@ export function Lenders() {
         <div className="flex flex-col items-start gap-6">
           <h2
             id="lenders-heading"
-            className="font-display text-3xl font-semibold tracking-tight text-balance md:text-4xl"
+            className="font-display text-3xl leading-[1.1] font-semibold tracking-tight text-balance md:text-4xl"
           >
             We&apos;re looking for our first lending partners
           </h2>
-          <p className="text-base leading-relaxed text-ink-foreground/75">
+          <p className="text-lg leading-relaxed font-normal text-ink-foreground/75 md:text-[20px]">
             Upsow doesn&apos;t lend its own money. We&apos;re talking to
             RBI-registered banks and NBFCs that want to reach small and
             mid-sized businesses through short-term trade credit.
@@ -53,7 +53,7 @@ export function Lenders() {
               key={o.title}
               className="flex flex-col gap-2 border-b border-ink-foreground/20 py-6 md:flex-row md:gap-8"
             >
-              <dt className="font-semibold md:w-56 md:shrink-0">{o.title}</dt>
+              <dt className="text-[15px] font-semibold md:w-56 md:shrink-0">{o.title}</dt>
               <dd className="text-base leading-relaxed text-ink-foreground/75">
                 {o.body}
               </dd>

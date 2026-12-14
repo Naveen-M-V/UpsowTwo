@@ -36,11 +36,11 @@ export function OrderExample() {
         <div className="flex flex-col gap-4">
           <h2
             id="example-heading"
-            className="font-display text-3xl font-semibold tracking-tight text-balance md:text-4xl"
+            className="font-display text-3xl leading-[1.1] font-semibold tracking-tight text-balance md:text-4xl"
           >
             One order, from checkout to repayment
           </h2>
-          <p className="text-base leading-relaxed text-muted-foreground">
+          <p className="text-lg leading-relaxed font-normal text-muted-foreground md:text-[20px]">
             This example shows how a single order would work on Upsow. The
             business names and amounts are made up for illustration.
           </p>

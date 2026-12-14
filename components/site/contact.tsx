@@ -62,11 +62,11 @@ export function Contact() {
         <div className="flex max-w-xl flex-col gap-5">
           <h2
             id="contact-heading"
-            className="font-display text-4xl font-semibold tracking-tight text-balance md:text-5xl"
+            className="font-display text-4xl leading-[1.1] font-semibold tracking-tight text-balance md:text-5xl"
           >
             Help us build it
           </h2>
-          <p className="text-lg leading-relaxed text-pretty text-muted-foreground">
+          <p className="text-lg leading-relaxed font-normal text-pretty text-muted-foreground md:text-[20px]">
             We&apos;re choosing our first businesses now. Tell us what you buy
             or sell, roughly how much each month, and the payment terms you
             work with today. We reply to every email.
