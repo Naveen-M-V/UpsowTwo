@@ -37,7 +37,7 @@ export function Lenders() {
             mid-sized businesses through short-term trade credit.
           </p>
           <a
-            href="mailto:partners@upsow.in?subject=Lending%20partnership%20with%20Upsow"
+            href="mailto:admin@upsow.in?subject=Lending%20partnership%20with%20Upsow"
             className={cn(
               buttonVariants(),
               'h-12 bg-ink-foreground px-6 text-base text-ink hover:bg-ink-foreground/90',
